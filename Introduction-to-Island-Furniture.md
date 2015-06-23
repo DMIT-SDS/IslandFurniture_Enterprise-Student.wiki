@@ -10,14 +10,10 @@
 
 The Island Furniture ERP System comprises of the following projects:
 
-1. [Enterprise Project](https://github.com/jasonsmk/IslandFurniture_Enterprise/wiki/Enterprise-Project)
-2. [Web Service Project](https://github.com/jasonsmk/IslandFurniture_Enterprise/wiki/Web-Service-Project)
-3. [Point-of-Sales (POS) Project](https://github.com/jasonsmk/IslandFurniture_Enterprise/wiki/Point-of-Sales-(POS)-Project)
-4. [Mobile App Project](https://github.com/jasonsmk/IslandFurniture_Enterprise/wiki/Mobile-App-Project)
+1. [Enterprise Project](https://github.com/DMIT-SDS/IslandFurniture_Enterprise-Student/wiki/Enterprise-Project)
+2. [Web Service Project](https://github.com/DMIT-SDS/IslandFurniture_Enterprise-Student/wiki/Web-Service-Project)
 
 
 Clone them now at:
-* [Enterprise Project](https://github.com/jasonsmk/IslandFurniture_Enterprise)
-* [Web Service Project](https://github.com/jasonsmk/IslandFurniture_WebService)
-* [Point-of-Sales Project](https://github.com/jasonsmk/IslandFurniture_POS)
-* [Mobile Application Project](https://github.com/jasonsmk/IslandFurniture_MobileApp)
+* [Enterprise Project](https://github.com/DMIT-SDS/IslandFurniture_Enterprise-Student)
+* [Web Service Project](https://github.com/jasonsmk/IslandFurniture_WebService-Student)
