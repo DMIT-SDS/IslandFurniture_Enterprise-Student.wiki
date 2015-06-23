@@ -9,4 +9,4 @@
 
 3. Open up `NetBeans IDE` then right-click to start `Glassfish 4.1 server`, then right-click again to `View Domain Admin Console` then follow the instructions [here](http://dev.mysql.com/doc/connector-j/en/connector-j-usagenotes-glassfish-config.html) to create a new `Connection Pool` and `JDBC Resource` for NetBeans to connect to MySQL database.
 
-Once everything is done, proceed to [Database Creation](https://github.com/jasonsmk/IslandFurniture_Enterprise/wiki/Database-Creation)
+Once everything is done, proceed to [Database Creation](https://github.com/IslandFurniture_Enterprise-Student/wiki/Database-Creation)
