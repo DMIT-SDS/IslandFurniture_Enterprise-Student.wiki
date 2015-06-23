@@ -1,6 +1,6 @@
 **Setting up the database for Island Furniture ERP System**
 
-In order to proceed, you will first have to ensure that you have gone through [Setting up the project](https://github.com/jasonsmk/IslandFurniture_Enterprise/wiki/Setting-up-the-project). 
+In order to proceed, you will first have to ensure that you have gone through [Setting up the project](https://github.com/DMIT-SDS/IslandFurniture_Enterprise-Student/wiki/Setting-up-the-project). 
 
 1. Open up `MySQL Workbench`.
 2. Copy the database dump below and paste it in a new query tab and execute it to create the database.
