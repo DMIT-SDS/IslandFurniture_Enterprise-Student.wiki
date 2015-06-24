@@ -15,3 +15,4 @@ This is a basic guide on using GitHub to perform versioning control for your pro
 5. At the same time, you can also choose to add "Collaborators" by searching for their usernames or you choose to add them later
 6. Next, you go to one of the repositories, go all the way to the bottom and you can see "or import code from another repository", click on `Import code` button
 7. For the **IslandFurniture_Enterprise-Student** repository, import this URL `https://github.com/DMIT-SDS/IslandFurniture_Enterprise-Student.git` and for the **IslandFurniture_WebService-Student** repository, import the URL `https://github.com/DMIT-SDS/IslandFurniture_WebService-Student.git` respectively
+8. After the imports are done, you can proceed to NetBeans 
