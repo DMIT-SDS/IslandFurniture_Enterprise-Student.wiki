@@ -2,7 +2,7 @@
 This is a basic guide on using GitHub to perform versioning control for your project.
 
 * **Setting up**
-*  
+* **Collaborating with team mates**
 
 ## Setting up
 1. Make sure you got a GitHub account, if you do not, please create one at [https://github.com/](https://github.com/)
@@ -25,3 +25,5 @@ This is a basic guide on using GitHub to perform versioning control for your pro
 11. Click on `Next > Next > Finish`, the project will now be cloned into your local machine
 12. After the cloning is done, click on `Open Project` button
 13. Repeat steps 9 to 12 for the other repository
+14. After it is done, you can now start running and editing the files in the application
+
