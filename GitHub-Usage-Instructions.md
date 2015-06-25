@@ -15,4 +15,13 @@ This is a basic guide on using GitHub to perform versioning control for your pro
 5. At the same time, you can also choose to add "Collaborators" by searching for their usernames or you choose to add them later
 6. Next, you go to one of the repositories, go all the way to the bottom and you can see "or import code from another repository", click on `Import code` button
 7. For the **IslandFurniture_Enterprise-Student** repository, import this URL `https://github.com/DMIT-SDS/IslandFurniture_Enterprise-Student.git` and for the **IslandFurniture_WebService-Student** repository, import the URL `https://github.com/DMIT-SDS/IslandFurniture_WebService-Student.git` respectively
-8. After the imports are done, you can proceed to NetBeans 
+8. After you have imported the two repositories, open up the NetBeans IDE so that you can clone a copy of the projects into your local machine
+9. Inside the NetBeans IDE, go to `Team > Git > Clone...`
+10. A new window `Clone Repository` will appear, fill in the fields as follow:
+ * Repository URL: `This is the Repository URL that you have just created inside GitHub, it will be in the following format 'https://github.com/[Your username]/IslandFurniture_Enterprise-Student.git'`
+ * User: `Your own GitHub username` 
+ * Password: `Your GitHub account password` (check the checkbox `Save Password`)
+ * Clone into: `Specify the local machine destination path you wish to clone your project into`
+11. Click on `Next > Next > Finish`, the project will now be cloned into your local machine
+12. After the cloning is done, click on `Open Project` button
+13. Repeat steps 9 to 12 for the other repository
