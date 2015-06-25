@@ -18,7 +18,7 @@ This is a basic guide on using GitHub to perform versioning control for your pro
 8. After you have imported the two repositories, open up the NetBeans IDE so that you can clone a copy of the projects into your local machine
 9. Inside the NetBeans IDE, go to `Team > Git > Clone...`
 10. A new window `Clone Repository` will appear, fill in the fields as follow:
- * Repository URL: `This is the Repository URL that you have just created inside GitHub, it will be in the following format 'https://github.com/[Your username]/IslandFurniture_Enterprise-Student.git'`
+ * Repository URL: `This is the Repository URL that you have just created inside GitHub, it will be in the following format 'https://github.com/[Your username]/[Repository name]'`
  * User: `Your own GitHub username` 
  * Password: `Your GitHub account password` (check the checkbox `Save Password`)
  * Clone into: `Specify the local machine destination path you wish to clone your project into`
