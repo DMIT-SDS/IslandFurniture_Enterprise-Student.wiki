@@ -7,3 +7,4 @@
 2. [Web Service Project](https://github.com/DMIT-SDS/IslandFurniture_Enterprise-Student/wiki/Web-Service-Project)
 
 ### [API Endpoints](https://github.com/DMIT-SDS/IslandFurniture_Enterprise-Student/wiki/API-Endpoints)
+### [GitHub Usage Instructions](https://github.com/DMIT-SDS/IslandFurniture_Enterprise-Student/wiki/GitHub-Usage-Instructions)
