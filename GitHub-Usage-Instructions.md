@@ -35,7 +35,7 @@ This is a basic guide on using GitHub to perform versioning control for your pro
 3. After cloning the project on your local machine, there are few actions you need to know when using GitHub on NetBeans IDE, they are the following:
  * **Commit**: Commit the changes that were made to the project
    * To start committing changes, right-click on the project/file, go to `Git` > `Commit...`
-    * A pop up window will show the changes you have made, confirm your changes and click on the `Commit` button to commit the changes
+    * A pop up window will show the changes you have made, describe your changes in the `Commit Message` text area, confirm your changes and click on the `Commit` button to commit the changes
     * Note that the changes are only confirmed on your local project and not updated on the repository, you have to push the changes using the action `Push` to update the project in the repository
  * **Pull**: Update your local copy with the latest changes made by other users in the repository
    * To start pulling any updated changes to the project, right-click on the project, go to `Git` > `Remote` > `Pull...`
