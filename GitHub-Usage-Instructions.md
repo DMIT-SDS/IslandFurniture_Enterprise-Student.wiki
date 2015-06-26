@@ -1,4 +1,6 @@
 # GitHub Usage Instructions
+GitHub allows collaborative editing and versioning control. You may track the changes done to the repository through the GitHub web application. 
+
 This is a basic guide on using GitHub to perform versioning control for your project.
 
 * **Setting up**
