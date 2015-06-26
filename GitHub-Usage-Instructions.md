@@ -38,8 +38,8 @@ This is a basic guide on using GitHub to perform versioning control for your pro
  * **Pull**: Update any new changes made by other users to your local copy
    * To start pulling any updated changes to the project, right-click on the project, go to `Git` > `Remote` > `Pull...`
     * Click on `Next >` > `Next >` > `Finish`, then any updated changes will be updated on your local copy
-    * Exception scenario 1: Result in a **checkout conflict** because you still got local modifications that are still not committed, in this case you have to either commit your changes or review/revert your modifications first and try pulling again
-    * Exception scenario 2: Result in a **merge commit**, when two person made changes to the same file but different parts of the file, just select `Merge` (DO NOT EVER CLICK ON `Rebase`) 
-    * Exception scenario 3: Result in a **merge conflict**, when two person made changes to the same file and overlapped parts of the file, you have to revert your modifications (you will lose your committed so you better backup first before reverting) then pull again
+    * Exception scenario 1: **checkout conflict** because you still got local modifications that are not committed, in this case you have to either commit your changes or review/revert your modifications first and try pulling again
+    * Exception scenario 2: **merge commit**, when two person made changes to the same file but different parts of the file, just select `Merge` (DO NOT EVER CLICK ON `Rebase`) 
+    * Exception scenario 3: **merge conflict**, when two person made changes to the same file and there are overlapping parts changes in the file, you have to revert your modifications (you will lose your committed so you better backup first before reverting) then pull again
  * **Push**: 
  * **Revert Modifications**: 
