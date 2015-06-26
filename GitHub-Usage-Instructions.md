@@ -32,14 +32,23 @@ This is a basic guide on using GitHub to perform versioning control for your pro
 2. First, clone the project into your local machine from a repository, perform steps 9 to 12 of "**Setting up**"
 3. After cloning the project on your local machine, there are few actions you need to know when using GitHub on NetBeans IDE, they are the following:
  * **Commit**: Commit the changes that were made to the project
-   * To start committing changes, right-click on the project, go to `Git` > `Commit...`
+   * To start committing changes, right-click on the project/file, go to `Git` > `Commit...`
     * A pop up window will show the changes you have made, confirm your changes and click on the `Commit` button to commit the changes
     * Note that the changes are only confirmed on your local project and not updated on the repository, you have to push the changes using the action `Push` to update the project in the repository
- * **Pull**: Update any new changes made by other users to your local copy
+ * **Pull**: Update your local copy with the latest changes made by other users in the repository
    * To start pulling any updated changes to the project, right-click on the project, go to `Git` > `Remote` > `Pull...`
     * Click on `Next >` > `Next >` > `Finish`, then any updated changes will be updated on your local copy
     * Exception scenario 1: **checkout conflict** because you still got local modifications that are not committed, in this case you have to either commit your changes or review/revert your modifications first and try pulling again
     * Exception scenario 2: **merge commit**, when two person made changes to the same file but different parts of the file, just select `Merge` (DO NOT EVER CLICK ON `Rebase`) 
     * Exception scenario 3: **merge conflict**, when two person made changes to the same file and there are overlapping parts changes in the file, you have to revert your modifications (you will lose your committed so you better backup first before reverting) then pull again
- * **Push**: 
- * **Revert Modifications**: 
+ * **Push**: Update your the repository with the latest changes made by you
+   * To start pushing any updated changes to the repository, right-click on the project, go to `Git` > `Remote` > `Push...`
+    * Click on `Next >` > `Next >` > `Finish`, then any updated changes will be updated on your local copy
+     * Note: Always ensure that you have committed your changes before pushing it to the repository
+ * **Revert Modifications**: To revert any changes made
+   * To revert any changes to a file, right-click on the file, go to `Git` > `Revert Modifications...`
+    * Important: Any changes that are reverted cannot be undone, so be careful when executing this action
+* Some golden rules to follow when using GitHub
+  * Golden Rule 1: Commit and push changes to the repository regularly to avoid conflict
+  * Golden Rule 2: Pull the project regularly to make sure it is up-to-date
+  * Golden Rule 3: Always do the following in sequence when you make any changes `Commit` > `Pull` > `Push`
