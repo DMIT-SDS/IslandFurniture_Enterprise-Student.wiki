@@ -13,7 +13,7 @@ _~You will need to use WinRar program to access the `guava-14.0.1.jar` file in o
 ### Running the application:
 
 1. To start running the project, start the `GlassFish Server`
-2. Once the web server has started, right-click on the EAR project and deploy it
+2. Once the web server has started, right-click on the EAR project (triangle icon) and deploy it
 3. Go to the WAR project, under `Web Pages`, right-click and run `A1/staffLogin.jsp` and `B/selectCountry.jsp` files to start the admin console and e-commerce console respectively
 4. Login credentials are as follows:
     * Admin Management Console - `E-mail Address`:`admin@if.com` and `Password`:`admin`
