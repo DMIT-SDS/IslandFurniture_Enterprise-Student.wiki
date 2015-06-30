@@ -14,7 +14,7 @@ The Island Furniture ERP System comprises of the following projects:
 2. [Web Service Project](https://github.com/DMIT-SDS/IslandFurniture_Enterprise-Student/wiki/Web-Service-Project)
 
 
-To start cloning the project files into your local machine, follow the instruction guide found in https://github.com/DMIT-SDS/IslandFurniture_Enterprise-Student/wiki/GitHub-Usage-Instructions
+To start cloning the project files into your local machine, follow the instruction guide for setting up found in https://github.com/DMIT-SDS/IslandFurniture_Enterprise-Student/wiki/GitHub-Usage-Instructions
 
 Clone them now at:
 * [Enterprise Project](https://github.com/DMIT-SDS/IslandFurniture_Enterprise-Student)
