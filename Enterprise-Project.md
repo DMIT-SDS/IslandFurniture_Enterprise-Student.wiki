@@ -3,7 +3,7 @@
 * Web application - Contains all the web pages and servlets for Admin Management Console and E-Commerce Console
 * Enterprise java application - Contains all the back-end method interfaces and entities
 
-_Note: The web application run best in **Google Chrome** browser_
+_Note: The web application runs best in **Google Chrome** browser_
 
 1. Locate the `beans.xml` file under `relative-path\IS3102_Project\lib` folder and place it inside `relative-path\NetBeans 8.0.2\enterprise\modules\ext\jersey2\ext\guava-14.0.1.jar\META-INF`folder
 2. In NetBeans, expand the web application project, right-click to navigate `Libraries -> Add Library -> Jersey 2.5.1 (JAX-RS RI)` and add the library into the project
