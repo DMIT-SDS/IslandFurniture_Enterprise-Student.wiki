@@ -1,6 +1,6 @@
 # API Endpoints
 A list of API endpoints that this project has, might come in handy for writing other front-end applications.
-All the API endpoints listed here are to be accessed using HTTP calls to the Web Service Project reverse proxy: `http://dmit.bulletplus.com/WebService_Mobile/webresources`
+All the API endpoints listed here are to be accessed using HTTP calls to the Web Service Project reverse proxy of your server.
 
  _All data returned from back-end is in `JSON` format._
 ### Static pages
