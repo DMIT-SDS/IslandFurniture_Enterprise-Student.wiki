@@ -5,5 +5,5 @@
 ### Deploying the application:
 
 1. Ensure that `GlassFish Server` has started
-2. Right-click on the EAR project and deploy it
+2. Right-click on the WAR WebService_Mobile project and deploy it
 3. You may now start communicating with the web services, refer to [API Endpoints](https://github.com/DMIT-SDS/IslandFurniture_Enterprise-Student/wiki/API-Endpoints) for usage
